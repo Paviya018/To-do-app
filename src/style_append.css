@@ -1,0 +1,19 @@
+/* Date Input Button Override */
+.date-input-btn {
+    font-family: inherit;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 140px;
+    padding: 0.6rem 1rem;
+}
+
+.date-input-btn::-webkit-calendar-picker-indicator {
+    filter: invert(0.5);
+    cursor: pointer;
+    margin-left: auto;
+}
+
+.date-input-btn.active::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+}
